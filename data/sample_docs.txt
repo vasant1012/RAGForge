@@ -1,0 +1,5 @@
+Machine learning is a field of AI that focuses on learning patterns from data.
+
+Retrieval-Augmented Generation (RAG) combines retrieval systems with generative models.
+
+FAISS is a library for efficient similarity search and clustering of dense vectors.

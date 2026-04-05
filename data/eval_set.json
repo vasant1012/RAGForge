@@ -1,0 +1,10 @@
+[
+  {
+    "question": "What’s the trade-off between bias and variance?",
+    "ground_truth": "The bias-variance trade-off is a fundamental concept in machine learning that describes the balance between two sources of error that affect the performance of a model: bias and variance. Bias refers to the error introduced by approximating a real-world problem with a simplified model. A model with high bias pays little attention to the training data and oversimplifies the model, leading to underfitting. Variance, on the other hand, refers to the error introduced by sensitivity to small fluctuations in the training data. A model with high variance pays too much attention to the training data and captures noise as if it were a true pattern, leading to overfitting. The trade-off is that as you decrease bias, you typically increase variance, and vice versa. The goal is to find a balance where both bias and variance are minimized to achieve good generalization on unseen data."
+  },
+  {
+    "question": "How is KNN different from k-means clustering?",
+    "ground_truth": "KNN (K-Nearest Neighbors) is a supervised learning algorithm used for classification and regression, while k-means is an unsupervised learning algorithm used for clustering. KNN makes predictions based on the similarity of new data points to labeled training data, whereas k-means groups unlabeled data points into clusters based on their similarity."
+  }
+]
