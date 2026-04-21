@@ -4,7 +4,6 @@ sentence-transformers
 faiss-cpu==1.7.4
 langchain
 langchain-community
-openai
 numpy==1.26.0
 torch
 torchvision
